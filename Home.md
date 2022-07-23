@@ -1,4 +1,4 @@
-実行コマンド集 <br>
+実行コマンドまとめ <br>
 
 `paint`: マウスでお絵かきできるアプリを実行(day23b)<br>
 `timer {milli second}`: ミリ秒を指定したタイマを実行(day23c)<br>
