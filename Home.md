@@ -9,3 +9,4 @@
 `fault zero`: ゼロ除算例外を発生させる<br>
 `grep`: 正規表現探索(day25c)<br>
 `Ctrl-D`: ファイル終端(EOF; End of File)<br>
+`cp`: コピー。Ubuntuと同様。<br>
