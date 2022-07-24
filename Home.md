@@ -10,3 +10,4 @@
 `grep`: 正規表現探索(day25c)<br>
 `Ctrl-D`: ファイル終端(EOF; End of File)<br>
 `cp`: コピー。Ubuntuと同様。<br>
+`dpage`: デマンドページング (day27b)<br>
